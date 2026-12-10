@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create account | Mudline Ceramics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;600;800&display=swap">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body data-page="auth" data-mode="register">
+  <header id="site-header"></header>
+  <main class="wrap">
+    <div class="auth">
+      <h1>Create account</h1>
+      <form id="auth-form" novalidate>
+        <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="password">Password (6+ characters)</label><input id="password" name="password" type="password" autocomplete="new-password" minlength="6" required></div>
+        <p class="msg" id="auth-msg" role="alert"></p>
+        <button class="btn block" type="submit">Create account</button>
+      </form>
+      <p class="note">Already have an account? <a href="/login.html">Log in</a></p>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+</body>
+</html>

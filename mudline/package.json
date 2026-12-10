@@ -1,0 +1,14 @@
+{
+  "name": "mudline-ceramics-store",
+  "version": "1.0.0",
+  "description": "Simple e-commerce store: Express.js + SQLite + vanilla HTML/CSS/JS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "dev": "node --no-warnings --watch server.js",
+    "reset-db": "node -e \"require('fs').rmSync('store.db',{force:true});require('fs').rmSync('store.db-wal',{force:true});require('fs').rmSync('store.db-shm',{force:true});console.log('Database removed. It will be re-created and re-seeded on next start.')\""
+  },
+  "engines": { "node": ">=22.13" },
+  "dependencies": { "express": "^4.21.2" },
+  "license": "MIT"
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mudline Ceramics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;600;800&display=swap">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body data-page="home" >
+  <header id="site-header"></header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <h1>Hand-thrown ceramics for everyday use.</h1>
+        <p>Mugs, bowls, vases and plates, glazed in small batches and made to be used daily.</p>
+      </div>
+      <div class="lineup" id="lineup" aria-hidden="true"></div>
+    </section>
+    <section aria-label="Products">
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+        <input class="search" id="search" type="search" placeholder="Search products" aria-label="Search products">
+      </div>
+      <div class="grid" id="grid" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+</body>
+</html>
